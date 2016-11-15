@@ -1,5 +1,5 @@
-[Back to USD Welcome Wagon site](usdrcg.github.io/WelcomeWagonHome.html)
-###To start you will need to open a terminal or command line interface. 
+[Back to USD Welcome Wagon site](usdrcg.github.io/WelcomeWagonHome.html)\n
+To start you will need to open a terminal or command line interface. 
 If you are using MobaXterm, use that. Otherwise open your terminal (Linux, Mac). 
 Next, you will need to login via an ssh session through the login node.  
 You must be given access by the HPC administrator (which can be requested by contacting Doug Jennewein).
@@ -16,7 +16,7 @@ If you have more than five attempts at logging in you will be locked out for one
 
 Once logged in successfully, all users should get the following message:
 
-	'''Last login: 
+	Last login: 
 	Welcome to hpc.usd.edu, 
 	The University of South Dakota's High-Performance Computing cluster
 
@@ -37,7 +37,7 @@ Once logged in successfully, all users should get the following message:
 	Helpdesk@usd.edu 
 	Toll Free:  877-225-0027 
 	Phone: 605-658-6000
-        '''
+        
 You will also get the command line prompt on the HPC system.
 
 	[user@login-0-0 ~]$ 
