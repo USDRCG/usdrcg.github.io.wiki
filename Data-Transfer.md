@@ -81,9 +81,10 @@ The syntax of the scp command has four parts:
 	4. The target local directory where this file will be downloaded to
 
 Type the scp command as follows (paste in path that was copied from HPC):
-      [kvasir7@sc2-139 Desktop]$ ls
-      2016-election-polls.tar.gz
-      [kvasir7@sc2-139 Desktop]$ scp 2016-election-polls.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
+
+        [kvasir7@sc2-139 Desktop]$ ls
+        2016-election-polls.tar.gz
+        [kvasir7@sc2-139 Desktop]$ scp 2016-election-polls.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
 	Joseph.Madison@hpc.usd.edu's password: 
 	2016-election-polls.tar.gz              100% 8893     8.7KB/s   00:00
 
@@ -98,7 +99,7 @@ Now as most things go we showed you the harder way first for transferring files.
 If you like moving files using the drag-and-drop method, that is what we are going to do next. 
 Note: using scp on the command line can be faster for some files (including large files). 
 This next file moving method uses sftp, or SSH (or Secure) File Transfer Protocol. 
-For this we will open up CyberDuck or FileZilla
+For this we will open up CyberDuck or FileZilla.
 
 In CyberDuck select the Open Connection button with the globe and plus sign.
 A new window will then pop up.
@@ -114,7 +115,7 @@ You should now see your files on the HPC. From here you can drag and drop files 
 
 Another option that you will need to use if you are going to be transferring large volumes of data between locations is a piece of software called Globus. 
 This is required for moving files around 1 TB or larger. 
-If you look here at their homepage, Globus.org,  you will see they have transferred around 207 Petabytes of data (as of Nov. 15, 2015).
+>If you look here at their homepage, Globus.org,  you will see they have transferred around 207 Petabytes of data (as of Nov. 15, 2015).
 >Just for reference, the all of the information in the library of congress converted to text files is one fourth of a petabyte.
 Globus will not be covered here today, but if you are interested or have questions feel free to contact us.
 
@@ -139,6 +140,7 @@ This will extract the files from the .zip
   		inflating: Police_points.shx       
   		inflating: ProvincePopulation.csv  
   		inflating: SouthAfricaCrimeStats_v2.csv  
+
 	[Joseph.Madison@login-0-0 demo_files]$ ls
 	2016-election-polls.tar.gz	       Police_bounds.prj  Police_points.dbf  Police_points.shx	     SouthAfricaCrimeStats_v2.csv
 	crime-statistics-for-south-africa.zip  Police_bounds.shp  Police_points.prj  ProvincePopulation.csv  water_molecule.txt
