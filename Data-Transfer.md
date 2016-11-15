@@ -1,5 +1,7 @@
 [Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
+##How to move files to and from HPC and deal with compressed files
+
 We often need to move files to and from the HPC. This section will cover the movement of files around computers both remote and local.
 
 Since we are moving more toward open science and data sharing, you might find a data set or scripts posted online. 
