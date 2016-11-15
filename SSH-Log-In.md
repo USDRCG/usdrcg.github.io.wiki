@@ -1,4 +1,5 @@
-[Back to USD Welcome Wagon site](usdrcg.github.io/WelcomeWagonHome.html)\n
+[Back to USD Welcome Wagon site](usdrcg.github.io/WelcomeWagonHome.html)
+
 To start you will need to open a terminal or command line interface. 
 If you are using MobaXterm, use that. Otherwise open your terminal (Linux, Mac). 
 Next, you will need to login via an ssh session through the login node.  
