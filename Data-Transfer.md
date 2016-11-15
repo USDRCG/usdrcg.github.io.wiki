@@ -25,7 +25,7 @@ Once there type in the command line wget and paste the address we copied from th
 After hitting enter you should see the file download.
 Verify it is there using ls.
 
-       [Joseph.Madison@login-0-0 demo_files]$ wget  usdrcg.github.io/crime-statistics-for-south-africa.zip 
+        [Joseph.Madison@login-0-0 demo_files]$ wget  usdrcg.github.io/crime-statistics-for-south-africa.zip 
 	--16:03:05--  http://usdrcg.github.io/crime-statistics-for-south-africa.zip
 	Resolving usdrcg.github.io... 151.101.32.133
 	Connecting to usdrcg.github.io|151.101.32.133|:80... connected.
@@ -146,7 +146,6 @@ This will extract the files from the .zip
 	2016-election-polls.tar.gz	       Police_bounds.prj  Police_points.dbf  Police_points.shx	     SouthAfricaCrimeStats_v2.csv
 	crime-statistics-for-south-africa.zip  Police_bounds.shp  Police_points.prj  ProvincePopulation.csv  water_molecule.txt
 	Police_bounds.dbf		       Police_bounds.shx  Police_points.shp  README
-
 
 For the other commonly encountered compressed file type, we have the tar file. 
 This can be extracted using the tar -xzvf command:
