@@ -1,8 +1,10 @@
-#Welcome to the usdrcg.github.io wiki!
+[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-##This is where we keep all of the documentation for you to use as you learn how to use USD's HPC.
+##Welcome to the USD HPC wiki!
 
-##Select topics from the navigation section.
+###This is where we keep all of the documentation for you to use as you learn how to use USD's HPC.
+
+###Select topics from the navigation section.
 
 Recommended order for beginners:
   1. SSH Log-In
