@@ -6,8 +6,8 @@
 
 ####Select topics from the navigation section.
 
->Recommended order for beginners:
-  >1. SSH Log-In
-  >2. Intro to Command Line
-  >3. Data Transfer
-  >4. Interactive Session
+Recommended order for beginners:
+  1. SSH Log-In
+  2. Intro to Command Line
+  3. Data Transfer
+  4. Interactive Session
