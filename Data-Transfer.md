@@ -56,6 +56,7 @@ To get files from your local computer, you will need to open a local terminal se
 	[kvasir7@sc2-139 ~]$
 
 We will repeat the wget command steps for the election polls file on the Welcome Wagon page for your local PC in the terminal.
+
   	[kvasir7@sc2-139 ~]$ cd Desktop
 	[kvasir7@sc2-139 Desktop]$ wget  usdrcg.github.io/2016-election-polls.tar.gz 
 	--16:06:43--  http://usdrcg.github.io/2016-election-polls.tar.gz
