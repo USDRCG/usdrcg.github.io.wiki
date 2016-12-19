@@ -31,7 +31,7 @@ Verify it is there using ls.
 	Length: 16206119 (15M) [application/zip]
 	Saving to: `crimes.zip'
 
-	100% [===============================================>] 16,206,119  19.8M/s   in    0.8s   
+	100% [===============================================>] 16,206,119  19.8M/s  in  0.8s   
 
 	16:03:09 (19.8 MB/s) - `crimes.zip' saved [16206119/16206119]
 
@@ -118,13 +118,13 @@ This is required for moving files around 1 TB or larger.
 >Just for reference, the all of the information in the library of congress converted to text files is one fourth of a petabyte.
 Globus will not be covered here today, but if you are interested or have questions feel free to contact us.
 
-###The last thing to mention in this doc is the decompression of files. As you might have noticed already, the files we got using wget are in the form of .zip and .tar.gz. (tar.gz is similar to .zip)
+###The last thing to mention in this section is the decompression of files. As you might have noticed already, the files we got using wget are in the form of .zip and .tar.gz. (tar.gz is similar to .zip).
 
 Compressed files are a great way to send large files via email, and when you have a directory with directories in it that you want to share as one file. 
 We will be doing this on the HPC.
 
 For zip files simply move them to the directory where you wish to have the files, make sure you are in that directory, and use the command unzip.
-This will extract the files from the .zip
+This will extract the files from the .zip.
 
       [Joseph.Madison@login-0-0 demo_files]$ ls
 	baseball.tar.gz  crimes.zip  README  water_molecule.txt
