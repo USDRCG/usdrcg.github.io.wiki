@@ -9,11 +9,7 @@ The first thing we will be doing is getting a file from the web.
 This will be accomplished with the wget command in the command line. 
 wget derives it’s name from world wide web and get, which makes sense considering what we are using it for. 
 
-First go to the Welcome Wagon Homepage located here: http://usdrcg.github.io/WelcomeWagonHome.html
-
-Once you are there, locate the light gray bar located near the bottom of the page. 
-Just above that you should see the two files that we are going to use. 
-Right-click the crime stats link and select “Copy Link Address” from the menu. 
+We will need the web addresses for the data files that we are going to use. Two data sets are provided in two different formats so you can practice extracting compressed files. 
 
 If you have not done so already, open a terminal and connect to the HPC and navigate to the folder/directory where you want this file to go.
 Use the pwd command to verify your location.
@@ -27,20 +23,20 @@ Once there type in the command line wget and paste the address we copied from th
 After hitting enter you should see the file download.
 Verify it is there using ls.
 
-        [Joseph.Madison@login-0-0 demo_files]$ wget  usdrcg.github.io/crime-statistics-for-south-africa.zip 
-	--16:03:05--  http://usdrcg.github.io/crime-statistics-for-south-africa.zip
+        [Joseph.Madison@login-0-0 demo_files]$ wget  http://usdrcg.github.io/crimes.zip 
+	--16:03:05--  http://usdrcg.github.io/crimes.zip
 	Resolving usdrcg.github.io... 151.101.32.133
 	Connecting to usdrcg.github.io|151.101.32.133|:80... connected.
 	HTTP request sent, awaiting response... 200 OK
 	Length: 16206119 (15M) [application/zip]
-	Saving to: `crime-statistics-for-south-africa.zip'
+	Saving to: `crimes.zip'
 
 	100% [===========================================================>] 16,206,119  19.8M/s   in 		0.8s   
 
-	16:03:09 (19.8 MB/s) - `crime-statistics-for-south-africa.zip' saved [16206119/16206119]
+	16:03:09 (19.8 MB/s) - `crimes.zip' saved [16206119/16206119]
 
 	[Joseph.Madison@login-0-0 demo_files]$ ls
-	crime-statistics-for-south-africa.zip  README  water_molecule.txt
+	crimes.zip  README  water_molecule.txt
 
 ###Now that we have some files to play with we are going to move them around. 
 To make the next step easier, while in the directory where we just downloaded these files type the Print Working Directory Command like this:
@@ -60,20 +56,20 @@ To get files from your local computer, you will need to open a local terminal se
 We will repeat the wget command steps for the election polls file on the Welcome Wagon page for your local PC in the terminal.
 
   	[kvasir7@sc2-139 ~]$ cd Desktop
-	[kvasir7@sc2-139 Desktop]$ wget  usdrcg.github.io/2016-election-polls.tar.gz 
-	--16:06:43--  http://usdrcg.github.io/2016-election-polls.tar.gz
+	[kvasir7@sc2-139 Desktop]$ wget  http://usdrcg.github.io/baseball.tar.gz 
+	--16:06:43--  http://usdrcg.github.io/baseball.tar.gz
 	Resolving usdrcg.github.io... 151.101.32.133
 	Connecting to usdrcg.github.io|151.101.32.133|:80... connected.
 	HTTP request sent, awaiting response... 200 OK
 	Length: 8893 (8.7K) [application/octet-stream]
-	Saving to: `2016-election-polls.tar.gz'
+	Saving to: `baseball.tar.gz'
 
 	100%[=================================>] 8,893       --.-K/s   in 0.04s  
 
-	16:06:43 (210 KB/s) - `2016-election-polls.tar.gz' saved [8893/8893]
+	16:06:43 (210 KB/s) - `baseball.tar.gz' saved [8893/8893]
 
 	kvasir7@sc2-139 Desktop]$ ls
-	2016-election-polls.tar.gz	       
+	baseball.tar.gz	       
 
 
 Once you have this file on your local PC, you can move it (any file you want) from your local PC to the HPC.
@@ -86,17 +82,17 @@ The syntax of the scp command has four parts:
 Type the scp command as follows (paste in path that was copied from HPC):
 
         [kvasir7@sc2-139 Desktop]$ ls
-        2016-election-polls.tar.gz
-        [kvasir7@sc2-139 Desktop]$ scp 2016-election-polls.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
+        baseball.tar.gz
+        [kvasir7@sc2-139 Desktop]$ scp baseball.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
 	Joseph.Madison@hpc.usd.edu's password: 
-	2016-election-polls.tar.gz              100% 8893     8.7KB/s   00:00
+	baseball.tar.gz              100% 8893     8.7KB/s   00:00
 
 The last line tells you stats on the transfer.
 You can also use scp for other data transfer applications including HPC to local PC, between HPCs, and between PCs.
 In a separate terminal where I am logged into the HPC, I can check that the file was transferred and put into demo_files.
 
 	[Joseph.Madison@login-0-0 demo_files]$ ls
-  	2016-election-polls.tar.gz  crime-statistics-for-south-africa.zip  README  water_molecule.txt
+  	baseball.tar.gz  crimes.zip  README  water_molecule.txt
   
 Now as most things go we showed you the harder way first for transferring files. 
 If you like moving files using the drag-and-drop method, that is what we are going to do next. 
@@ -130,9 +126,9 @@ We will be doing this on the HPC.
 For zip files simply move them to the directory where you wish to have the files, make sure you are in that directory, and use the command unzip.
 This will extract the files from the .zip
     	[Joseph.Madison@login-0-0 demo_files]$ ls
-	2016-election-polls.tar.gz  crime-statistics-for-south-africa.zip  README  water_molecule.txt
-	[Joseph.Madison@login-0-0 demo_files]$ unzip crime-statistics-for-south-africa.zip 
-	Archive:  crime-statistics-for-south-africa.zip
+	baseball.tar.gz  crimes.zip  README  water_molecule.txt
+	[Joseph.Madison@login-0-0 demo_files]$ unzip crimes.zip 
+	Archive:  crimes.zip
   		inflating: Police_bounds.dbf       
   		inflating: Police_bounds.prj       
   		inflating: Police_bounds.shp       
@@ -145,19 +141,21 @@ This will extract the files from the .zip
   		inflating: SouthAfricaCrimeStats_v2.csv  
 
 	[Joseph.Madison@login-0-0 demo_files]$ ls
-	2016-election-polls.tar.gz	       Police_bounds.prj  Police_points.dbf  Police_points.shx	     SouthAfricaCrimeStats_v2.csv
-	crime-statistics-for-south-africa.zip  Police_bounds.shp  Police_points.prj  ProvincePopulation.csv  water_molecule.txt
+	baseball.tar.gz	       Police_bounds.prj  Police_points.dbf  Police_points.shx	     SouthAfricaCrimeStats_v2.csv
+	crimes.zip  Police_bounds.shp  Police_points.prj  ProvincePopulation.csv  water_molecule.txt
 	Police_bounds.dbf		       Police_bounds.shx  Police_points.shp  README
 
 For the other commonly encountered compressed file type, we have the tar file. 
 This can be extracted using the tar -xzvf command:
 	[Joseph.Madison@login-0-0 demo_files]$ ls
-	2016-election-polls.tar.gz  crime-statistics-for-south-africa.zip  README  water_molecule.txt
-	[Joseph.Madison@login-0-0 demo_files]$ tar -xzvf 2016-election-polls.tar.gz 
-	./2016-election-polls/
-	./2016-election-polls/presidential_polls.csv
+	baseball.tar.gz  crimes.zip  README  water_molecule.txt
+	[Joseph.Madison@login-0-0 demo_files]$ tar -xvsf baseball.tar.gz
+        Baseball/
+        Baseball/batting.csv
+        Baseball/pitching.csv
+        Baseball/college.csv
 	[Joseph.Madison@login-0-0 demo_files]$ ls
-	2016-election-polls  2016-election-polls.tar.gz  crime-statistics-for-south-africa.zip	README	water_molecule.txt
+	Baseball  baseball.tar.gz  crimes.zip	README	water_molecule.txt
 
 >Note that -xzvf has the following meaning: -x, extract; -z gunzip; -v, verbose; -f use a file
 
