@@ -81,9 +81,9 @@ The syntax of the scp command has four parts:
 
 Type the scp command as follows (paste in path that was copied from HPC):
 
-      [kvasir7@sc2-139 Desktop]$ ls
-      baseball.tar.gz
-      [kvasir7@sc2-139 Desktop]$ scp baseball.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
+    [kvasir7@sc2-139 Desktop]$ ls
+    baseball.tar.gz
+    [kvasir7@sc2-139 Desktop]$ scp baseball.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
 	Joseph.Madison@hpc.usd.edu's password: 
 	baseball.tar.gz              100% 8893     8.7KB/s   00:00
 
@@ -103,18 +103,18 @@ For this we will open up CyberDuck or FileZilla.
 In CyberDuck select the Open Connection button with the globe and plus sign.
 A new window will then pop up.
 
-*In the top drop down menu select SFTP option. 
-*Enter hpc.usd.edu for server. 
-*Enter your username and password. 
-*Don’t change the port number. 
-*Click connect. 
-*Then in new window Click Allow. 
+* In the top drop down menu select SFTP option. 
+* Enter hpc.usd.edu for server. 
+* Enter your username and password. 
+* Don’t change the port number. 
+* Click connect. 
+* Then in new window Click Allow. 
 
 You should now see your files on the HPC. From here you can drag and drop files between either computer as you desire. Easy!
 
 Another option that you will need to use if you are going to be transferring large volumes of data between locations is a piece of software called Globus. 
 This is required for moving files around 1 TB or larger. 
->If you look here at their homepage, Globus.org,  you will see they have transferred around 207 Petabytes of data (as of Nov. 15, 2015).
+>If you look here at their homepage, Globus.org,  you will see they have transferred around 207 Petabytes of data (as of Nov. 15, 2016).
 >Just for reference, the all of the information in the library of congress converted to text files is one fourth of a petabyte.
 Globus will not be covered here today, but if you are interested or have questions feel free to contact us.
 
