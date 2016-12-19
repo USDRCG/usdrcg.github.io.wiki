@@ -126,7 +126,7 @@ We will be doing this on the HPC.
 For zip files simply move them to the directory where you wish to have the files, make sure you are in that directory, and use the command unzip.
 This will extract the files from the .zip
 
-    	[Joseph.Madison@login-0-0 demo_files]$ ls
+      [Joseph.Madison@login-0-0 demo_files]$ ls
 	baseball.tar.gz  crimes.zip  README  water_molecule.txt
 	[Joseph.Madison@login-0-0 demo_files]$ unzip crimes.zip 
 	Archive:  crimes.zip
