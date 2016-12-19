@@ -23,7 +23,7 @@ Once there type in the command line wget and paste the address we copied from th
 After hitting enter you should see the file download.
 Verify it is there using ls.
 
-        [Joseph.Madison@login-0-0 demo_files]$ wget  http://usdrcg.github.io/crimes.zip 
+      [Joseph.Madison@login-0-0 demo_files]$ wget  http://usdrcg.github.io/crimes.zip 
 	--16:03:05--  http://usdrcg.github.io/crimes.zip
 	Resolving usdrcg.github.io... 151.101.32.133
 	Connecting to usdrcg.github.io|151.101.32.133|:80... connected.
@@ -81,9 +81,9 @@ The syntax of the scp command has four parts:
 
 Type the scp command as follows (paste in path that was copied from HPC):
 
-        [kvasir7@sc2-139 Desktop]$ ls
-        baseball.tar.gz
-        [kvasir7@sc2-139 Desktop]$ scp baseball.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
+      [kvasir7@sc2-139 Desktop]$ ls
+      baseball.tar.gz
+      [kvasir7@sc2-139 Desktop]$ scp baseball.tar.gz Joseph.Madison@hpc.usd.edu:/home/Joseph.Madison/demo_files
 	Joseph.Madison@hpc.usd.edu's password: 
 	baseball.tar.gz              100% 8893     8.7KB/s   00:00
 
@@ -125,6 +125,7 @@ We will be doing this on the HPC.
 
 For zip files simply move them to the directory where you wish to have the files, make sure you are in that directory, and use the command unzip.
 This will extract the files from the .zip
+
     	[Joseph.Madison@login-0-0 demo_files]$ ls
 	baseball.tar.gz  crimes.zip  README  water_molecule.txt
 	[Joseph.Madison@login-0-0 demo_files]$ unzip crimes.zip 
@@ -147,6 +148,7 @@ This will extract the files from the .zip
 
 For the other commonly encountered compressed file type, we have the tar file. 
 This can be extracted using the tar -xzvf command:
+
 	[Joseph.Madison@login-0-0 demo_files]$ ls
 	baseball.tar.gz  crimes.zip  README  water_molecule.txt
 	[Joseph.Madison@login-0-0 demo_files]$ tar -xvsf baseball.tar.gz
