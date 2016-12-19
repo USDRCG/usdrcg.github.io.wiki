@@ -98,19 +98,9 @@ Now as most things go we showed you the harder way first for transferring files.
 If you like moving files using the drag-and-drop method, that is what we are going to do next. 
 Note: using scp on the command line can be faster for some files (including large files). 
 This next file moving method uses sftp, or SSH (or Secure) File Transfer Protocol. 
-For this we will open up CyberDuck or FileZilla.
+For this we will open up MobaXterm or FileZilla. In MobaXterm, the file explorer/hierarchy is visible just to the left of the command line interface.
 
-In CyberDuck select the Open Connection button with the globe and plus sign.
-A new window will then pop up.
-
-* In the top drop down menu select SFTP option. 
-* Enter hpc.usd.edu for server. 
-* Enter your username and password. 
-* Don’t change the port number. 
-* Click connect. 
-* Then in new window Click Allow. 
-
-You should now see your files on the HPC. From here you can drag and drop files between either computer as you desire. Easy!
+From that portion of the MobaXterm window, you can drag and drop files between either computer as you desire. Easy!
 
 Another option that you will need to use if you are going to be transferring large volumes of data between locations is a piece of software called Globus. 
 This is required for moving files around 1 TB or larger. 
