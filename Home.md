@@ -1,4 +1,4 @@
-[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
+##[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
 ##Welcome to the USD HPC wiki!
 
@@ -11,3 +11,5 @@ Recommended order for beginners:
   2. [Intro to Command Line](https://github.com/USDRCG/usdrcg.github.io/wiki/Intro-to-the-Command-Line)
   3. [Data Transfer](https://github.com/USDRCG/usdrcg.github.io/wiki/Data-Transfer)
   4. [Interactive Session](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)
+
+[Next Topic](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
