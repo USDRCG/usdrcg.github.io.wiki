@@ -12,5 +12,5 @@ Recommended order for beginners:
   3. [Data Transfer](https://github.com/USDRCG/usdrcg.github.io/wiki/Data-Transfer)
   4. [Interactive Session](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)
 
-
-[Next Topic (SSH Log-In)](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
+***
+[Next Topic (SSH Log-In)>>](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
