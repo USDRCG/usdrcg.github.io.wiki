@@ -51,3 +51,6 @@ Once logged in successfully, all users should get the following message:
 You will also get the command line prompt on the HPC system.
 
 	[user@login-0-0 ~]$ 
+
+
+[Previous Topic (Home)](https://github.com/USDRCG/usdrcg.github.io/wiki)     [Next Topic (Intro to Command Line)](https://github.com/USDRCG/usdrcg.github.io/wiki/Intro-to-the-Command-Line)
