@@ -1,1 +1,1 @@
-![](usdrcg.github.io/images/logo_home.png)
+![](http://usdrcg.github.io/images/logo_home.png)
