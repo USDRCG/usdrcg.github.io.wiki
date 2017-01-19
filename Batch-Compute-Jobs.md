@@ -75,17 +75,23 @@ The file /share/apps/examples/template.qsub (included below) as a starting point
     echo "Hello, World!"
 
 ##Monitoring Batch Jobs
-All jobs are assigned a job ID and can be monitored with the qstat command which lists all of your running and scheduled jobs. 
+All jobs are assigned a job ID and can be monitored with the qstat command which lists all of your running and scheduled jobs. Here is an example of user jsmith monitoring a job.
+
+    [jsmith@login-0-0 best]$ qstat
+    job-ID  prior   name   	user     	state submit/start at 	queue                      	slots ja-task-ID
+    ---------------------------------------------------------------------------------------
+    5842    0.00000 best-jsmi jsmith            qw	12/14/2009 12:18:07                          	4
+ 
+The output of the qstat command shows a list of your jobs and what state they’re in. In this case there is only one job (job 5842) running and it is in the qw or "queued, waiting" state. The qstat command will show an 'r' for jobs that are running, and an 'e' for jobs in an error state.
 
 To see a listing of all running and scheduled jobs for all users type
+
     qstat -u '*'
+
 Once a job completes, it is no longer listed in the qstat output.
 
-Here is an example of user jsmith monitoring a job.
+##Canceling a Job
+To cancel a running or waiting job use the qdel command and pass it the job id of the job you’d like to terminate. You can only cancel jobs for which you are the owner. Here’s an example:
 
-[jsmith@login-0-0 best]$ qstat
-job-ID  prior   name   	user     	state submit/start at 	queue                      	slots ja-task-ID
----------------------------------------------------------------------------------------
-5842    0.00000 best-jsmi jsmith qw	12/14/2009 12:18:07                          	4
- 
-The output of the qstat command shows a list of your jobs and what state they’re in. In this case there is only one job (job 5842) running and it is in the qw or “queued, waiting” state. The qstat command will show an ‘r’ for jobs that are running, and an ‘e’ for jobs in an error state.
+    [jsmith@login-0-0 ~]$ qdel 5842
+    jsmith has registered the job 5842 for deletion
