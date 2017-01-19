@@ -1,3 +1,5 @@
+[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
+
 # Batch Jobs
 
 A batch job runs a program or series of programs without manual intervention. This is useful when launching complex or time-consuming jobs. Unlike interactive qlogin sessions batch jobs continue to run even if you log out. All of their output is written to a file (or files) instead of to the screen.
