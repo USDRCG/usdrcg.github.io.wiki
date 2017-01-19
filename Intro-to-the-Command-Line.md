@@ -61,9 +61,9 @@ This is a powerful tool with many applications but here I will type 'Hello World
 I will then use ctrl-X to exit.
 This will give me a prompt for saving changes. 
 
-Save modified buffer (ANSWERING "No" WILL DESTROY CHANGES) ?              
- Y Yes
- N No           ^C Cancel
+        Save modified buffer (ANSWERING "No" WILL DESTROY CHANGES) ?              
+         Y Yes
+         N No           ^C Cancel
 
 Type in yes.
 You will then be prompted to verify the file name, hit enter or change the original name and hit enter.
