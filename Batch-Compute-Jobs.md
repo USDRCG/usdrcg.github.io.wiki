@@ -1,6 +1,4 @@
 The following script is an example job submission script. While the script is a standard Bash shell script, you do not execute it directly, but rather pass it to the qsub command. For this reason, consider using the convention of saving such files with a .qsub extension. Parameters for SGE are placed in special comments beginning with #$. For a complete description, see the qsub man page (man qsub).
-
-#!/bin/bash
 	
 # example.qsub
 # Example qsub job submission script for launching a parallel MrBayes job
