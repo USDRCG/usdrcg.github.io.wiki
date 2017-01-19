@@ -95,3 +95,53 @@ To cancel a running or waiting job use the qdel command and pass it the job id o
 
     [jsmith@login-0-0 ~]$ qdel 5842
     jsmith has registered the job 5842 for deletion
+
+## Example Batch Jobs
+The directory /share/apps/examples contains example batch jobs.
+
+### Elephant
+
+    djennewe@login-0-0 my_examples $ cp -r /share/apps/examples/elephant .
+    djennewe@login-0-0 my_examples $ ls
+    elephant
+    djennewe@login-0-0 my_examples $ cd elephant
+    djennewe@login-0-0 elephant $ ls
+    elephant.py  elephant.qsub  README
+    djennewe@login-0-0 elephant $ qsub elephant.qsub
+    Your job 510127 ("elephant-job") has been submitted
+    djennewe@login-0-0 elephant $ qstat
+    job-ID  prior   name       user         state submit/start at     queue                          slots ja-task-ID
+    -----------------------------------------------------------------------------------------------------------------
+     510127 0.00000 elephant-j djennewe     qw    01/19/2017 11:37:27                                    1
+    djennewe@login-0-0 elephant $ qstat
+    djennewe@login-0-0 elephant $ ls
+    elephant-err.txt  elephant-out.txt  elephant.png  elephant.py  elephant.qsub  README
+    djennewe@login-0-0 elephant $
+
+You can view the output file elephant.png by copying it to your computer and opening it.
+
+### Parallel processor NWChem
+
+    djennewe@login-0-0 my_examples $ cp -r /share/apps/examples/nwchem .
+    djennewe@login-0-0 my_examples $ ls
+    nwchem
+    djennewe@login-0-0 my_examples $ cd nwchem
+    djennewe@login-0-0 nwchem $ ls
+    nwchem-water.qsub  README  water_molecule.nw
+    djennewe@login-0-0 nwchem $ qsub nwchem-water.qsub
+    Your job 510128 ("nwchem-water-job") has been submitted
+    djennewe@login-0-0 nwchem $ qstat
+    job-ID  prior   name       user         state submit/start at     queue                          slots ja-task-ID
+    -----------------------------------------------------------------------------------------------------------------
+    510128 0.00000 nwchem-wat djennewe     qw    01/19/2017 11:41:36                                    4
+    djennewe@login-0-0 nwchem $ qstat
+    job-ID  prior   name       user         state submit/start at     queue                          slots ja-task-ID
+    -----------------------------------------------------------------------------------------------------------------
+    510128 0.51968 nwchem-wat djennewe     r     01/19/2017 11:41:46 32core128GB.q@compute-0-43.loc     4
+    djennewe@login-0-0 nwchem $ qstat
+    djennewe@login-0-0 nwchem $ ls
+    h2o_freq.b     h2o_freq.db          h2o_freq.hess    h2o_freq.nmode  nwchem-water-err.txt  README
+    h2o_freq.b^-1  h2o_freq.drv.hess    h2o_freq.movecs  h2o_freq.p      nwchem-water-out.txt  water_molecule.nw
+    h2o_freq.c     h2o_freq.fd_ddipole  h2o_freq.mp2nos  h2o_freq.zmat   nwchem-water.qsub
+    djennewe@login-0-0 nwchem $
+
