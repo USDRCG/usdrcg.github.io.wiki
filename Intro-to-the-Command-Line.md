@@ -14,6 +14,7 @@ We can also list the files in out current working directory.
 
 To move to the demo_files sub-directory, we can use the cd (change directory) command. 
 We can follow this up with the pwd command to verify we have moved to the demo_files sub-directory.
+
 	[Joseph.Madison@login-0-0 ~]$ cd demo_files
 	[Joseph.Madison@login-0-0 demo_files]$ pwd
 	/home/Joseph.Madison/demo_files
