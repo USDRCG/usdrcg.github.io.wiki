@@ -147,3 +147,6 @@ You can view the output file elephant.png by copying it to your computer and ope
     h2o_freq.c     h2o_freq.fd_ddipole  h2o_freq.mp2nos  h2o_freq.zmat   nwchem-water.qsub
     djennewe@login-0-0 nwchem $
 
+***
+
+[<<Previous Topic (Interactive Session)](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)  
