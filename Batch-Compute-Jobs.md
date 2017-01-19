@@ -1,53 +1,85 @@
-The following script is an example job submission script. While the script is a standard Bash shell script, you do not execute it directly, but rather pass it to the qsub command. For this reason, consider using the convention of saving such files with a .qsub extension. Parameters for SGE are placed in special comments beginning with #$. For a complete description, see the qsub man page (man qsub).
-	
-# example.qsub
-# Example qsub job submission script for launching a parallel MrBayes job
-	
-# run the job in the current working directory
-#$ -cwd
-	
-# Job name:
-#$ -N example-job
-	
-# Use the orte (OpenMPI) runtime environment with 16 CPUs
-#$ -pe orte 16
-	
-# Send email upon job end/abort/suspend to the specified address
-# Possible values for -m are:
-#   'b'     Mail is sent at the beginning of the job.
-#   'e'     Mail is sent at the end of the job.
-#   'a'     Mail is sent when the job is aborted or rescheduled.
-#   's'     Mail is sent when the job is suspended.
-#   'n'     No mail is sent.
-#$ -M jsmith@email.com -m eas
-	
-# Output file name, all stdout goes here
-#$ -o mrbayes-out
-	
-# Errors output file name, all stderr is written to this file
-#$ -e mrbayes-err
-	
-# Export all current environment variables to the scheduled job
-#$ -V
-	
-# Execute the program
-mpirun -np 16 /share/apps/mrbayes/mb-multi myinput.nex
+# Batch Jobs
 
+A batch job runs a program or series of programs without manual intervention. This is useful when launching complex or time-consuming jobs. Unlike interactive qlogin sessions batch jobs continue to run even if you log out. All of their output is written to a file (or files) instead of to the screen.
 
-Programs using a parallel library other than MPI (eg GAMESS) can also be launched in this manner, as well as serial programs such as Paup.
+You do not need to specify which compute nodes to run the job. The qstat command will automatically choose an available compute node or nodes. If no suitable nodes are available, your job will be put into a wait state and will launch as soon as compute nodes are available. 
 
-To schedule the job defined in example.qsub, use the qsub command:
+## Job Submission Scripts
+Batch jobs are defined in a _job submission script_ and launched via the qsub command. 
 
-qsub examplel.qsub
+The file /share/apps/examples/template.qsub (included below) as a starting point for creating your own job scripts
 
+    # template.qsub: Example job submission script
+    
+    # This is a comment.
+    # Lines beginning with the # symbol are comments and are not interpreted by 
+    # the Job Scheduler.
+    
+    # Lines beginning with #$ are special commands to configure the job.
+    		
+    ### Job Configuration Starts Here #############################################
+    # Run the job in the current working directory (Don't change this)
+    #$ -cwd
+    
+    # Run this job in the normal Bash shell environment (Don't change this)
+    #$ -S /bin/bash
+    
+    # Export all current environment variables to the job (Don't change this)
+    #$ -V
+    
+    # Parallel environment and number of CPU cores
+    # Syntax -pe <parallel_environment> <cpu_cores>
+    # Possible values include:
+    #   threaded - for shared-memory jobs running on a single compute node
+    #   orte     - for multi-node jobs using OpenMPI
+    # CPU cores: 1-32 for parallel jobs this should match what you pass to 
+    #   mpirun below
+    #
+    # In this example we request 1 CPU core on a single compute node
+    #$ -pe threaded 1
+    			
+    # Job name - this will show up in the output of the qstat command
+    # Don't use spaces or special characters
+    #$ -N myjob
+    					
+    # Output file name - all regular output goes to this file instead of the screen
+    #$ -o myjob-out.txt
+    							
+    # Error output file name - all Job Errors are written to this file
+    #$ -e myjob-err.txt
+    
+    # Send email upon job end/abort/suspend to the specified address
+    # Possible values for -m are:
+    #   'b'     Mail is sent at the beginning of the job.
+    #   'e'     Mail is sent at the end of the job.
+    #   'a'     Mail is sent when the job is aborted or rescheduled.
+    #   's'     Mail is sent when the job is suspended.
+    #   'n'     No mail is sent.
+    # Fill in your email address and uncomment the line below to enable email
+    ##$ -M jsmith@email.com -m eas
+    						
+    ### Commands to run your program start here ####################################
+    # Set up environment
+    # Examples:
+    # source /share/apps/nwchem/env.sh
+    # source /share/apps/qiime/env.sh
+    # source /share/apps/openmpi/env.sh
+    
+    # Run your program(s)
+    # NOTE: CPU count passed to "mpirun -np" must match the number erquestred via 
+    # the -pe parameter above.
+    # Examples:
+    # mpirun -np 4 nwchem myfile
+    # mpirun -np 16 /share/apps/mrbayes/mb-multi myfile.nex
+    # python myscript.py
+    echo "Hello, World!"
 
-Monitoring Jobs
+##Monitoring Batch Jobs
+All jobs are assigned a job ID and can be monitored with the qstat command which lists all of your running and scheduled jobs. 
 
-Jobs may be monitored from the command line with the qstat command or via the web on the cluster’s Job Queue web page.
-
-qstat
-
-Jobs launched via the “run” commands as well as custom jobs and qlogin sessions are assigned a job ID and can be monitored with the qstat command which lists all of your running and scheduled jobs. To see a listing of all running and scheduled jobs for all users type qstat -u ‘*’. When your job completes, it will no longer be listed in the qstat output.
+To see a listing of all running and scheduled jobs for all users type
+    qstat -u '*'
+Once a job completes, it is no longer listed in the qstat output.
 
 Here is an example of user jsmith monitoring a job.
 
@@ -57,14 +89,3 @@ job-ID  prior   name   	user     	state submit/start at 	queue                  
 5842    0.00000 best-jsmi jsmith qw	12/14/2009 12:18:07                          	4
  
 The output of the qstat command shows a list of your jobs and what state they’re in. In this case there is only one job (job 5842) running and it is in the qw or “queued, waiting” state. The qstat command will show an ‘r’ for jobs that are running, and an ‘e’ for jobs in an error state.
-
-Job Queue web page
-
-On campus users can view a web page listing all running and scheduled jobs on the Job Queue page.
-
-Canceling a Job
-
-To cancel a job use the qdel command and pass it the job id of the job you’d like to terminate. Here’s an example:
-
-[jsmith@login-0-0 ~]$ qdel 5842
-jsmith has registered the job 5842 for deletion
