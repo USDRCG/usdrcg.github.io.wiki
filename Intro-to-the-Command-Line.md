@@ -10,6 +10,43 @@ Users have access to both a shared home directory as well as local scratch stora
 
 Each cluster node has a directory called /scratch which all users may write to. The scratch directory resides on a node’s local disk and ranges from 60GB to 130GB in size, depending on the node.
 
-###Transferring files
+###Basic Command Line Skills 
 
-Files may be transferred to your home directory on the cluster via the scp command, various point-and-click apps, or by the following network path: \\hpc.usd.edu\yourusername.
+To show your current working directory: pwd
+
+To list files in your current directory: ls
+
+To move down in your current working directory tree: cd
+
+To move up in your current working directory tree: cd ..
+
+To move files: mv
+
+To remove files: rm (note, be sure you want to move files as there are no backups on the HPC)
+
+To remove a directory and all of the files in it: rm -r
+
+
+Once this is complete you will make a .txt file with nano in one of the directories.
+
+Show:
+
+nano name
+
+We will then move the .txt file you created from one directory to another (show this and let
+
+everyone complete task).
+
+-mv
+
+Now we will remove the .txt and directory you put it in
+
+-rm, rm -r
+
+-(express caution here)
+
+Next, we will explore the /share/apps directory.
+
+-example, go into a program and read a man or README
+
+-give them a bit of time to do this
