@@ -10,7 +10,7 @@ Users have access to both a shared home directory as well as local scratch stora
 
 Each cluster node has a directory called /scratch which all users may write to. The scratch directory resides on a node’s local disk and ranges from 60GB to 130GB in size, depending on the node.
 
-###Basic Command Line Skills 
+###Basic Command Line Skills (with examples)
 
 First we will use the pwd (print working directory) command to show our current location.
 
