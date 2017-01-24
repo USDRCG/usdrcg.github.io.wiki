@@ -1,10 +1,10 @@
 [Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
-Storage
-
-Users have access to both a shared home directory as well as local scratch storage on each cluster node. Note: Home directories and scratch space are not backed up.
 
 Home Directory
 Your home directory is stored on a central storage server and shared over the network to all cluster nodes. By default each home directory has a quota of 250GB storage. If you need more space, contact us and we will try to accommodate you.
+
+Storage
+Users have access to both a shared home directory as well as local scratch storage on each cluster node. Note: Home directories and scratch space are not backed up.
 
 Scratch directory
 Each cluster node has a directory called /scratch which all users may write to. The scratch directory resides on a node’s local disk and ranges from 60GB to 130GB in size, depending on the node.
