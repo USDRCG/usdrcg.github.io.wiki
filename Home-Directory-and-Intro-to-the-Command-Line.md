@@ -1,6 +1,6 @@
 [Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-##Home Directory
+#Home Directory
 
 Your home directory is stored on a central storage server and shared over the network to all cluster nodes. By default each home directory has a quota of 250GB storage. If you need more space, contact us and we will try to accommodate you.
 
