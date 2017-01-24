@@ -12,41 +12,110 @@ Each cluster node has a directory called /scratch which all users may write to. 
 
 ###Basic Command Line Skills 
 
-To show your current working directory: pwd
+First we will use the pwd (print working directory) command to show our current location.
 
-To list files in your current directory: ls
+[Joseph.Madison@login-0-0 ~]$ pwd
+/home/Joseph.Madison
 
-To move down in your current working directory tree: cd
+We can also list the files in out current working directory.
 
-To move up in your current working directory tree: cd ..
+[Joseph.Madison@login-0-0 ~]$ ls
+demo_files  dissertation_research  install_files
 
-To move files: mv
+To move to the demo_files sub-directory, we can use the cd (change directory) command. We can follow this up with the pwd command to verify we have moved to the demo_files sub-directory.
 
-To remove files: rm (note, be sure you want to move files as there are no backups on the HPC)
+[Joseph.Madison@login-0-0 ~]$ cd demo_files
+[Joseph.Madison@login-0-0 demo_files]$ pwd
+/home/Joseph.Madison/demo_files
 
-To remove a directory and all of the files in it: rm -r
+We can also move backwards in our directory line using the cd .. command. Here we will move from the demo_files back to the Joseph.Madison directory.
 
+[Joseph.Madison@login-0-0 demo_files]$ cd ..
+[Joseph.Madison@login-0-0 ~]$ pwd
+/home/Joseph.Madison
 
-Once this is complete you will make a .txt file with nano in one of the directories.
+Next we will make two new directories in the Joseph.Madison directory. We can do this using the mkdir command. We will call our directories exp1 and exp2. Verifying that the two new directories were created can be done by using ls.
 
-Show:
+[Joseph.Madison@login-0-0 ~]$ mkdir exp1
+[Joseph.Madison@login-0-0 ~]$ mkdir exp2
+[Joseph.Madison@login-0-0 ~]$ ls
+demo_files  dissertation_research  exp1  exp2  install_files
 
-nano name
+Next, we will make a text file in the exp1 directory. We first have to cd into the exp1 directory. It is again good practice to verify your location with pwd.
 
-We will then move the .txt file you created from one directory to another (show this and let
+[Joseph.Madison@login-0-0 ~]$ cd exp1
+[Joseph.Madison@login-0-0 exp1]$ pwd
+/home/Joseph.Madison/exp1
 
-everyone complete task).
+Next, we will create a file using a text editor. Here we will use nano (there are others including emacs and vi, but nano is simple). We use the nano command followed by the name of what we want to call the new file.
 
--mv
+[Joseph.Madison@login-0-0 exp1]$ nano file1
 
-Now we will remove the .txt and directory you put it in
+Once you press enter you will be moved into the text editor. A cursor at the top of the page is where your text will be entered as you type. This is a powerful tool with many applications but here I will type 'Hello World!'
 
--rm, rm -r
+GNU nano 1.3.12             File: file1                       Modified  
 
--(express caution here)
+Hello World!
 
-Next, we will explore the /share/apps directory.
+I will then use ctrl-X to exit. This will give me a prompt for saving changes.
 
--example, go into a program and read a man or README
+    Save modified buffer (ANSWERING "No" WILL DESTROY CHANGES) ?              
+     Y Yes
+     N No           ^C Cancel
 
--give them a bit of time to do this
+Type in yes. You will then be prompted to verify the file name, hit enter or change the original name and hit enter.
+
+File Name to Write:file1
+
+You will then be brought back to the directory you put the file in. You can verify your location with pwd.
+
+[Joseph.Madison@login-0-0 exp1]$
+[Joseph.Madison@login-0-0 exp1]$ pwd
+/home/Joseph.Madison/exp1
+
+You can also move the file you just made with the mv command. Here, I will move file1 from the exp1 directory to the exp2 directory. I will also change directories to the exp2 directory and verify my file was moved. Note: You must specify the entirety of the directory you are moving to, otherwise your file will just be renamed (mv can double over as a rename command).
+
+[Joseph.Madison@login-0-0 exp1]$ mv file1 /home/Joseph.Madison/exp2
+[Joseph.Madison@login-0-0 exp1]$ cd ..
+[Joseph.Madison@login-0-0 ~]$ cd exp2
+[Joseph.Madison@login-0-0 exp2]$ ls
+file1
+
+If you want to copy a file instead of moving it, you can use the cp command in the same manner.
+
+[Joseph.Madison@login-0-0 exp1]$ cp file1 /home/Joseph.Madison/exp2
+[Joseph.Madison@login-0-0 exp1]$ ls
+file1
+[Joseph.Madison@login-0-0 exp1]$ cd ..
+[Joseph.Madison@login-0-0 ~]$ cd exp2
+[Joseph.Madison@login-0-0 exp2]$ ls
+file1
+
+The file is now in both locations.
+
+Another command that is very useful and very dangerous is the remove command rm.
+
+    The HPC does not backup files so if you remove a file or directory it is gone (always have backup files elsewhere such as on your local PC!) Here I will remove file1 from exp2. You can ls and nothing should be there (you will be sent back to the command prompt.
+
+[Joseph.Madison@login-0-0 exp2]$ rm file1
+[Joseph.Madison@login-0-0 exp2]$ ls
+[Joseph.Madison@login-0-0 exp2]$ 
+
+Directories can also be used using the rm -r command. This command will also delete any files contained in the directory. You first have to move the parent directory. After deleting you can verify it is no longer there using ls.
+
+[Joseph.Madison@login-0-0 exp2]$ cd ..
+[Joseph.Madison@login-0-0 ~]$ pwd       
+/home/Joseph.Madison
+[Joseph.Madison@login-0-0 ~]$ rm -r exp2
+[Joseph.Madison@login-0-0 ~]$ ls
+demo_files  dissertation_research  exp1  install_files
+
+Another useful command is the whoami command. This command will tell you what user you are on the system (and is also a nice sanity check late at night)
+
+[Joseph.Madison@login-0-0 ~]$ whoami
+Joseph.Madison
+
+The last subject of discussion in this doc will be the echo command. The echo command can serve many functions such as calling shell and environment variable values. Here it is demonstrated by simply repeating what we enter.
+
+[Joseph.Madison@login-0-0 ~]$ echo HPC is fun!
+HPC is fun!
