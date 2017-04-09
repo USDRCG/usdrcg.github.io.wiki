@@ -1,6 +1,6 @@
 [Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-##How to connect to the HPC using SSH
+## How to connect to the HPC using SSH
 
 To start you will need to open a terminal or command line interface. 
 If you are using MobaXterm, use that. Otherwise open your terminal (Linux, Mac). 
