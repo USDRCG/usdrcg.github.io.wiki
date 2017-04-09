@@ -33,9 +33,12 @@ Next, run the rclone configuration. A prompt will notify you that no remote conn
     q) Quit config
     n/r/c/s/q> n
 
-A lot of information will populate the screen. The first will be a list of available services. In this section, we will choose #7, Google Drive.
+It will prompt you to enter a name. Enter _remote_.
 
     name> remote
+
+A lot of information will populate the screen. The first will be a list of available services. In this section, we will choose #7, Google Drive.
+
     Type of storage to configure.
     Choose a number from below, or type in your own value
      1 / Amazon Drive
@@ -65,5 +68,40 @@ A lot of information will populate the screen. The first will be a list of avail
     13 / Yandex Disk
        \ "yandex"
     Storage> 7
+
+The next two prompts will need to be left blank. Simply press _Enter_ to move to the next.
+
+    Google Application Client Id - leave blank normally.
+    client_id> 
+    Google Application Client Secret - leave blank normally.
+    client_secret>
+    
+The next step will ask if you would like to use an autoconfiguration. Since we access the HPC remotely, we must manually connect. Therefore, type _n_.
+
+    Remote config
+    Use auto config?
+     * Say Y if not sure
+     * Say N if you are working on a remote or headless machine or Y didn't work
+    y) Yes
+    n) No
+    y/n> n
+
+The configuration will provide a web address for you to copy and paste into your browser. A browser window may automatically appear.
+
+    If your browser doesn't open automatically go to the following link: https://accounts.google.com/o/oauth2/auth?
+client_id=20224.apps.googleusercontent.com&redirect_uri=urn%33Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=e3e26d91623cce1977b57109
+    Log in and authorize rclone for access
+
+In the browser window, either select the Google account you wish to use or sign into one.
+
+Google will ask if you'd like to provide account access to rclone. Select _Allow_. Then, it will give you a code to copy and paste into your terminal window.
+
+    Enter verification code> 4/iBdkaFE_TQVDw1TdCKD1g1f4w7LHyrUYOj0nQ
+
+
+
+
+
+
 
 
