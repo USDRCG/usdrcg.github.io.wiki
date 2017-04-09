@@ -1,20 +1,16 @@
 [To USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-# rclone
+# Configuring rclone for Google Drive
 
 This software syncs your HPC directory with many popular cloud storage services. Here we will cover instructions for Google Drive, OneDrive and DropBox. If you need to use another service, you can consult the documentation found on [rclone's website](https://rclone.org/docs/) or you may contact us for assistance.
 
-## Quick Set-up and Configuration
+## Set-up and Configuration
 
 First, we need to add rclone to your path. You can also check to make sure you're sourcing the correct file using the _which_ command.
 
      [Wendi.Sapp@login-0-0 ~]$ source /share/apps/rclone/env.sh
      [Wendi.Sapp@login-0-0 ~]$ which rclone
      /share/apps/rclone/rclone
-
-## Usage
-
-### For Google Drive
 
 If you wish to have a separate directory which will contain your Google Drive, make it and navigate there before continuing. For example:
 
