@@ -1,24 +1,24 @@
 [Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-###Home Directory
+### Home Directory
 
 Your home directory is stored on a central storage server and shared over the network to all cluster nodes. By default each home directory has a quota of 250GB storage. If you need more space, contact us and we will try to accommodate you.
 
-###Storage
+### Storage
 
 Users have access to both a shared home directory as well as local scratch storage on each cluster node. Note: Home directories and scratch space are not backed up.
 
-###Scratch Directory
+### Scratch Directory
 
 Each cluster node has a directory called /scratch which all users may write to. The scratch directory resides on a node’s local disk and ranges from 60GB to 130GB in size, depending on the node.
 
-###Transferring Files
+### Transferring Files
 
 Files may be transferred to your home directory on the cluster via the scp command, various point-and-click apps, or by the following network path: \\hpc.usd.edu\yourusername.
 
-###Command Line Basics (with examples)
+### Command Line Basics (with examples)
 
-First we will use the pwd (print working directory) command to show our current location.
+First, we will use the pwd (print working directory) command to show our current location.
 	
 	[Joseph.Madison@login-0-0 ~]$ pwd
 	/home/Joseph.Madison
@@ -35,14 +35,14 @@ We can follow this up with the pwd command to verify we have moved to the demo_f
 	[Joseph.Madison@login-0-0 demo_files]$ pwd
 	/home/Joseph.Madison/demo_files
 
-We can also move backwards in our directory line using the cd .. command. 
+We can also move backward in our directory line using the cd .. command. 
 Here we will move from the demo_files back to the Joseph.Madison directory.
 
 	[Joseph.Madison@login-0-0 demo_files]$ cd ..
 	[Joseph.Madison@login-0-0 ~]$ pwd
 	/home/Joseph.Madison
 
-Next we will make two new directories in the Joseph.Madison directory.
+Next, we will make two new directories in the Joseph.Madison directory.
 We can do this using the mkdir command.
 We will call our directories exp1 and exp2.
 Verifying that the two new directories were created can be done by using ls.
