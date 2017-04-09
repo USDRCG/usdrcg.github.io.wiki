@@ -1,7 +1,5 @@
 [To USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-# Configuring rclone for Google Drive
-
 This software syncs your HPC directory with many popular cloud storage services. Here we will cover instructions for Google Drive, OneDrive and DropBox. If you need to use another service, you can consult the documentation found on [rclone's website](https://rclone.org/docs/) or you may contact us for assistance.
 
 ## Set-up and Configuration
