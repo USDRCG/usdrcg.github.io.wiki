@@ -98,6 +98,38 @@ Google will ask if you'd like to provide account access to rclone. Select _Allow
 
     Enter verification code> 4/iBdkaFE_TQVDw1TdCKD1g1f4w7LHyrUYOj0nQ
 
+Your terminal will ask you to verify your actions. If there are no errors, type _y_.
+
+    --------------------
+    [remote]
+    client_id =
+    client_secret =
+    token = {"access_token":"ya29.GlsoBJR8t-nYjipMBY40mg0NcNPy09Gr0bJ0fpJmjPaZHWkNgrzeQoVkf5YxUabwETj-R9sBhEm-WX_HvAbrjQYZr-
+    TokvlhSWYmFM34Gxx7HBy3d_coyTcZsgEz","token_type":"Bearer","refresh_token":"1/HUvQRFACa8H1mkZscYUeEkhrQvTXxsHH_XF67aRQ-ak","expiry":"2017-04-09T19:41:04.517496-05:00"}
+    --------------------
+    y) Yes this is OK
+    e) Edit this remote
+    d) Delete this remote
+    y/e/d> y
+
+Finally, we'll need to exit the set-up. Do so by typing _q_.
+
+    Current remotes:
+    
+    Name                 Type
+    ====                 ====
+    remote               drive
+    
+    e) Edit existing remote
+    n) New remote
+    d) Delete remote
+    r) Rename remote
+    c) Copy remote
+    s) Set configuration password
+    q) Quit config
+    e/n/d/r/c/s/q> q
+
+You have completed the set-up for Google Drive.
 
 
 
