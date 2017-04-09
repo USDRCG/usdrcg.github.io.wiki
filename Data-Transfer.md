@@ -157,5 +157,5 @@ This should cover the majority of your data transferring needs, but if you want 
 
 ***
 
-[<<Previous Topic (Intro to Command Line)](https://github.com/USDRCG/usdrcg.github.io/wiki/Intro-to-the-Command-Line)  
+[<<Previous Topic (Intro to Command Line)](https://github.com/USDRCG/usdrcg.github.io/wiki/Home-Directory-and-Intro-to-the-Command-Line)  
 [Next Topic (Interactive Sessions)>>](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)
