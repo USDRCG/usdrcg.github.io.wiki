@@ -33,7 +33,7 @@ Next, run the rclone configuration. A prompt will notify you that no remote conn
     q) Quit config
     n/r/c/s/q> n
 
-It will prompt you to enter a name. Enter _remote_.
+It will prompt you to enter a name. Enter the name, in this case, _remote_.
 
     name> remote
 
@@ -88,8 +88,7 @@ The next step will ask if you would like to use an autoconfiguration. Since we a
 
 The configuration will provide a web address for you to copy and paste into your browser. A browser window may automatically appear.
 
-    If your browser doesn't open automatically go to the following link: https://accounts.google.com/o/oauth2/auth?
-client_id=20224.apps.googleusercontent.com&redirect_uri=urn%33Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=e3e26d91623cce1977b57109
+    If your browser doesn't open automatically go to the following link: https://accounts.google.com/o/oauth2/auth?client_id=20224.apps.googleusercontent.com&redirect_uri=urn%33Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=e3e26d91623cce1977b57109
     Log in and authorize rclone for access
 
 In the browser window, either select the Google account you wish to use or sign into one.
