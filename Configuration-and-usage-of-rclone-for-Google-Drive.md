@@ -1,6 +1,6 @@
 [To USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
 
-This software syncs your HPC directory with many popular cloud storage services. Here we will cover instructions for Google Drive, OneDrive and DropBox. If you need to use another service, you can consult the documentation found on [rclone's website](https://rclone.org/docs/) or you may contact us for assistance.
+This software syncs your HPC directory with many popular cloud storage services. Here we will cover instructions for Google Drive.
 
 <hr>
 
@@ -125,6 +125,35 @@ Finally, we'll need to exit the set-up. Do so by typing _q_.
     e/n/d/r/c/s/q> q
 
 You have completed the set-up for Google Drive.
+
+<hr>
+
+## Usage
+
+In this section, we'll cover a few basic commands to get your HPC directories and Google Drive folders synced.
+
+First, you can list files and directories in the remote drive (Google Drive). In this command, you start by using the rclone command, followed by the list command. Then, the name of the remote service is needed, here the name is _remote_. After the name, include a colon and then the path (folder). The following is the standard format, followed by an example.
+
+    rclone ls remote:path
+    rclone ls remote:Miscellaneous/Scripts/
+
+Similarly, you can list the directories in your cloud storage.
+
+     rclone lsd remote:path
+
+If you'd like to sync two folders (one on HPC and one on Google Drive), you can use the following command:
+
+   rclone sync source:path destination:path
+
+>If dest:path doesn’t exist, it is created and the source:path contents go there.
+
+
+
+    
+
+
+
+
 
 
 
