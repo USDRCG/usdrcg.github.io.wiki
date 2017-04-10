@@ -2,6 +2,8 @@
 
 This software syncs your HPC directory with many popular cloud storage services. Here we will cover instructions for Google Drive, OneDrive and DropBox. If you need to use another service, you can consult the documentation found on [rclone's website](https://rclone.org/docs/) or you may contact us for assistance.
 
+<hr>
+
 ## Set-up and Configuration
 
 First, we need to add rclone to your path. You can also check to make sure you're sourcing the correct file using the _which_ command.
