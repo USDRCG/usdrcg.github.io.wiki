@@ -1,4 +1,4 @@
- [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki)
+ [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki/Welcome-to-the-USD-HPC-wiki!)
 
 New User Training
   1. [SSH Log-In](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
