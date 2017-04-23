@@ -1,6 +1,7 @@
  [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki/Welcome-to-the-USD-HPC-wiki!)
 
 ### New User Training
+  0. [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
   1. [SSH Log-In](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
   2. [Home Directory and Intro to Command Line](https://github.com/USDRCG/usdrcg.github.io/wiki/Home-Directory-and-Intro-to-the-Command-Line)
   3. [Data Transfer](https://github.com/USDRCG/usdrcg.github.io/wiki/Data-Transfer)
