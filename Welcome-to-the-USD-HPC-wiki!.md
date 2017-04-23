@@ -1,4 +1,4 @@
-[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
+[Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
 #### This is where we keep all of the documentation for you to use as you learn how to use USD's HPC.
 
