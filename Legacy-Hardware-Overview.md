@@ -1,22 +1,22 @@
-###Overview
+### Overview
 744 Processing cores
 45 compute nodes, 1 login node,
 1 management node 
 
-###Processors
+### Processors
 Dual-, Quad-, 12-core, and 16-core AMD Opteron
 
-###RAM
+### RAM
 4GB - 128GB per node 
 
-###Storage
+### Storage
 67GB -890GB local scratch disk per node
 70TB centrally shared network storage 
 
-###Network
+### Network
 Dedicated gigabit Ethernet compute and storage networks
 
-###Details
+### Details
 Compute nodes 0 through 15
 
     Each node contains:
