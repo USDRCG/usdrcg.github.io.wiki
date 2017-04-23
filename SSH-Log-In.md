@@ -1,4 +1,4 @@
-[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
+[Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
 ## How to connect to the HPC using SSH
 
@@ -37,7 +37,7 @@ Once logged in successfully, all users should get the following message:
 	* USER HOME DIRECTORIES ARE NOT BACKED UP
 	* Computations should not be run directly on this login system.  
 	* Computational jobs running on this login system will be terminated without warning.	
-	* Publications resulting from use of this resource should acknowledge: "Computations supporting this project were performed on High-Performance Computing systems at the University of South Dakota."
+	* Publications resulting from the use of this resource should acknowledge: "Computations supporting this project were performed on High-Performance Computing systems at the University of South Dakota."
 	* Research Computing staff assisting in the project in any way should be acknowledged. For example: "Research Computing Manager Doug Jennewein provided valuable technical expertise to this project."
 
 	If you have any questions, please contact the Help Desk. 
