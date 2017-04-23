@@ -8,7 +8,7 @@
   5. [Batch Compute Jobs](https://github.com/USDRCG/usdrcg.github.io/wiki/Batch-Compute-Jobs)
 
 ### Software and Applications
-  * rclone for [GoogleDrive  ](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-Google-# Drive) [OneDrive  ](%) [DropBox  ](%)
+  * rclone for [GoogleDrive  ](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-Google-Drive) [OneDrive  ](%) [DropBox  ](%)
   * [Modules](%)
   * [Gaussian](%)
 
