@@ -1,4 +1,4 @@
-[To USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
+[Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
 This software syncs your HPC directory with many popular cloud storage services. Here we will cover instructions for Google Drive.
 
