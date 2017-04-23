@@ -1,4 +1,4 @@
-[Back to USD Welcome Wagon site](http://usdrcg.github.io/WelcomeWagonHome.html)
+[Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
 # Batch Jobs
 
