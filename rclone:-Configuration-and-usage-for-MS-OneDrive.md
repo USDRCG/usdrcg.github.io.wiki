@@ -67,9 +67,9 @@ A lot of information will populate the screen. The first will be a list of avail
 
 The next two prompts will need to be left blank. Simply press _Enter_ to move to the next.
 
-    Google Application Client Id - leave blank normally.
+    OneDrive Application Client Id - leave blank normally.
     client_id> 
-    Google Application Client Secret - leave blank normally.
+    OneDrive Application Client Secret - leave blank normally.
     client_secret>
     
 The next step will ask if you would like to use an autoconfiguration. Since we access the HPC remotely, we must manually connect. Therefore, type _n_.
@@ -84,10 +84,10 @@ The next step will ask if you would like to use an autoconfiguration. Since we a
 
 The configuration will provide a web address for you to copy and paste into your browser. A browser window may automatically appear.
 
-    If your browser doesn't open automatically go to the following link: https://microsoft.accounts.com/o/oauth2/auth?client_id=20224.apps.googleusercontent.com&redirect_uri=urn%33Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=e3e26d91623cce1977b57109
+    If your browser doesn't open automatically go to the following link: https://microsoft.accounts.com/o/oauth2/auth?client_id=20224.apps.Driveusercontent.com&redirect_uri=urn%33Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.drive.com%2Fauth%2Fdrive&state=e3e26d91623cce1977b57109
     Log in and authorize rclone for access
 
-In the browser window, either select the Google account you wish to use or sign into one.
+In the browser window, either select the OneDrive account you wish to use or sign into one.
 
 Microsoft will ask if you'd like to provide account access to rclone. Select _Allow_. Then, it will give you a code to copy and paste into your terminal window.
 
@@ -132,7 +132,7 @@ You have completed the set-up for Microsoft OneDrive.
 
 In this section, we'll cover a few basic commands to get your HPC directories and OneDrive folders synced.
 
-First, you can list files and directories in the remote drive (Google Drive). In this command, you start by using the rclone command, followed by the list command. Then, the name of the remote service is needed, here the name is _remote_. After the name, include a colon and then the path (folder). The following is the standard format, followed by an example.
+First, you can list files and directories in the remote drive (OneDrive). In this command, you start by using the rclone command, followed by the list command. Then, the name of the remote service is needed, here the name is _remote_. After the name, include a colon and then the path (folder). The following is the standard format, followed by an example.
 
     rclone ls remote:path
     rclone ls remote:Miscellaneous/Scripts/
