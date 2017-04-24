@@ -1,3 +1,3 @@
-Welcome to the usdrcg.github.io wiki!
+Welcome to the USDRCG wiki!
 
 wat?
