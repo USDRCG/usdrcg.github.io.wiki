@@ -1,4 +1,4 @@
- [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki/USDRCG-Wiki-Home)
+ [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki)
 
 ### New User Training
   0. [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
