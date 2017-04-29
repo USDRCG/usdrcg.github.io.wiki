@@ -38,3 +38,32 @@ The simplest way to run a Gaussian job is to use the `rungaussian` command. To r
 >    %Mem=2.5GB
 
 
+### Writing your own job submission script
+
+Advanced users may wish to run Gaussian with their own job submission script. When writing your own scripts to submit multi-processor Gaussian jobs, your script should request processors from the “smp” parallel environment to ensure all processors are provisioned from a single compute node. For example, to request 4 processors, include a line like the following in your job script:
+
+    #$ -pe smp 4
+
+Your script should also request memory from the job scheduler by including `-l mem_free=X` where X is the amount of memory you wish to request for your job (500M, 2G, etc). Note that while Gaussian’s %Mem specifies the amount of memory for the entire job, mem_free specifies the amount of memory per processor (see below).
+
+The number of processors requested in your job script should match the amount specified by %NProcShared in your input file. The amount of memory requested by %Mem in your input file should be equal to the amount requested with mem_free times the number of processors requested. For example, a job submission script for a 4-processor job requesting a total of 4GB memory would contain the following two lines:
+
+    #$ -pe smp 4
+    #$ -l mem_free=1G
+
+And the corresponding lines in the Gaussian input file would be
+
+    %NProcShared=4
+    %Mem=4GB
+
+Similarly, you can request scratch disk with `-l scratch_free`. The following example requests 10GB of scratch disk:
+
+    #$ -l scratch_free=10G
+
+
+
+### Customizing the Scratch Directory, GAUSS_SCRDIR
+
+By default, the Gaussian scratch directory resides on local disk in the /scratch directory. If your gaussian jobs’ RWF files are filling up the /scratch/ directory, a possible workaround may be to use the %RWF command in your Gaussian input file. The %RWF command allows you to provide a specific location for Gaussian’s read-write, and you can pass it the name of a directory in your home directory (eg %RWF=/home/jsmith/gaussian/rwf). User home directories have much larger capacity than local disk, and in our experience writing a single large file such as Gaussian’s RWF file to this location should be at least as fast as writing to local disk.
+
+
