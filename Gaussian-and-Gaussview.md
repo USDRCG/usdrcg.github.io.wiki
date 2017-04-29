@@ -66,4 +66,42 @@ Similarly, you can request scratch disk with `-l scratch_free`. The following ex
 
 By default, the Gaussian scratch directory resides on local disk in the /scratch directory. If your gaussian jobs’ RWF files are filling up the /scratch/ directory, a possible workaround may be to use the %RWF command in your Gaussian input file. The %RWF command allows you to provide a specific location for Gaussian’s read-write, and you can pass it the name of a directory in your home directory (eg %RWF=/home/jsmith/gaussian/rwf). User home directories have much larger capacity than local disk, and in our experience writing a single large file such as Gaussian’s RWF file to this location should be at least as fast as writing to local disk.
 
+<hr>
+
+## GaussView
+
+### Running GaussView
+
+To run GaussView you must connect to the cluster with “X11 Forwarding” enabled in your SSH client. On Mac and Linux this means connecting with “ssh -X” instead of just “ssh”. On Windows it means setting up an X server and selecting Connection->SSH->X11->
+
+Once logged in, type
+
+    source /share/apps/g09/g09.sh
+
+and then type
+
+    gv
+
+The GaussView window should display on your screen.
+
+### Launching Gaussian from GaussView
+
+To avoid overwhelming the login machine, GaussView should run Gaussian only via the `rungaussian` command. To configure GaussView to launch Gaussian via the `rungaussian` command do the following (this only needs to be done once):
+
+From GaussView, select File->Preferenes
+
+The GaussView Preferences screen is displayed.
+
+Select Job Setup on the left.
+
+Select “Execute using custom command line”
+
+In the Command Line box, delete and existing text and type
+
+    rungaussian @INFILE
+
+The GaussView Preferences screen should now look like this
+
+
+
 
