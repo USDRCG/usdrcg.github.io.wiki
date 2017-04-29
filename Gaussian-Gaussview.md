@@ -32,7 +32,9 @@ The simplest way to run a Gaussian job is to use the `rungaussian` command. To r
 >* No more than 8 processors and 31GB memory may be requested by a single Gaussian job.
 >* Scratch disk may be specified with -s
 >* A Gaussian input file requesting 4 processors and 2.5 GB of memory would contain the following two lines:
+>
 >    %NProcShared=4
+>
 >    %Mem=2.5GB
 
 
