@@ -88,19 +88,33 @@ The GaussView window should display on your screen.
 
 To avoid overwhelming the login machine, GaussView should run Gaussian only via the `rungaussian` command. To configure GaussView to launch Gaussian via the `rungaussian` command do the following (this only needs to be done once):
 
-From GaussView, select File->Preferenes
+1. From GaussView, select File->Preferenes. The GaussView Preferences screen is displayed.
 
-The GaussView Preferences screen is displayed.
+2. Select Job Setup on the left.
 
-Select Job Setup on the left.
+3. Select “Execute using custom command line”
 
-Select “Execute using custom command line”
-
-In the Command Line box, delete and existing text and type
+4. In the Command Line box, delete and existing text and type
 
     rungaussian @INFILE
 
-The GaussView Preferences screen should now look like this
+The GaussView Preferences screen should now look like this:
+
+![_GaussView Set-Up_](http://usdrcg.github.io/assets/img/GaussViewjobsetup.png)
+
+
+5. Click OK
+
+>Notes:
+>
+>* When you launch Gaussian, GaussView will immediately display the following message:
+>
+>![_GaussView Error_](http://usdrcg.github.io/assets/img/GaussianJobterminated.png)
+>
+>* This is because GaussView doesn’t know that Gaussian has been launched on a compute node instead of the login node >where GaussView is running.
+>
+>* The GaussView job manager (under Calculate->Current Jobs) will not report on any launched jobs. Your Gaussian job will be managed by the job scheduler in the same manner as your regular Gaussian jobs. You can see your Gaussian job’s job ID and monitor its execution with `qstat` and cancel it with `qdel`.
+
 
 
 
