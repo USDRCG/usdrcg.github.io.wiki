@@ -15,7 +15,7 @@
     * [DropBox](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-Dropbox)
   * [Modules](%)
   * [Gaussian](https://github.com/USDRCG/usdrcg.github.io/wiki/Gaussian-and-Gaussview)
-  * [PAUP](%)
+  * [PAUP](https://github.com/USDRCG/usdrcg.github.io/wiki/PAUP)
 
 ### Other Information
   * [Legacy Hardware Overview](https://github.com/USDRCG/usdrcg.github.io/wiki/Legacy-Hardware-Overview)
