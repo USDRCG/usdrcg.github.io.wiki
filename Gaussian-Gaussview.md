@@ -21,31 +21,18 @@ The simplest way to run a Gaussian job is to use the `rungaussian` command. To r
     rungaussian myinput.com
 
 >Notes:
-
 >* Standard output is written to the file `Gaussian-USERNAME-JOBID.out`, and errors are written to `Gaussian-USERNAME-JOBID.err`.
-
 >* GAUSS_SCRDIR is set to '/scratch/yourusername/JOBID'.
-
 >* Scratch disk may be requested after the input file name with -s, 'rungaussian myinput.com -s 10G'
-
 >* If no scratch disk is specified, 1GB is used.
-
 >* Your Gaussian input file should contain a %NProcShared line requesting a specific number of processors.
-
 >* It should also contain a %Mem line requesting a specific amount of memory (100MB, 2GB, etc).
-
 >* If the number of processors is not specified 1 processor is used.
-
 >* If memory is not specified 1GB is used.
-
 >* No more than 8 processors and 31GB memory may be requested by a single Gaussian job.
-
 >* Scratch disk may be specified with -s
-
 >* A Gaussian input file requesting 4 processors and 2.5 GB of memory would contain the following two lines:
-
 >    %NProcShared=4
-
 >    %Mem=2.5GB
 
 
