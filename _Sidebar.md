@@ -14,7 +14,8 @@
     * [OneDrive](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-MS-OneDrive)
     * [DropBox](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-Dropbox)
   * [Modules](%)
-  * [Gaussian](%)
+  * [Gaussian](https://github.com/USDRCG/usdrcg.github.io/wiki/Gaussian-and-Gaussview)
+  * [PAUP](%)
 
 ### Other Information
   * [Legacy Hardware Overview](https://github.com/USDRCG/usdrcg.github.io/wiki/Legacy-Hardware-Overview)
