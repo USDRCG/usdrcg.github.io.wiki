@@ -47,7 +47,7 @@ Next, we'll need to load our text onto the HPC. If you need assistance moving fi
 
 > I'll work with a file in .txt format. If you have a .pdf or other format, you can either convert it or find an R package that will load the file type.
 
-How we can launch R and get started text mining!
+Now we can launch R and get started text mining!
 
     [Wendi.Sapp@login-0-0 ~]$ R
     
