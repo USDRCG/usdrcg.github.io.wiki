@@ -14,7 +14,7 @@
     * [OneDrive](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-MS-OneDrive)
     * [DropBox](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-Dropbox)
   * [Text Mining in R](https://github.com/USDRCG/usdrcg.github.io/wiki/Text-Mining-in-R)
-  * [Modules](%)
+  * [Modules](https://github.com/USDRCG/usdrcg.github.io/wiki/Modules)
   * [Gaussian](https://github.com/USDRCG/usdrcg.github.io/wiki/Gaussian-and-Gaussview)
   * [PAUP](https://github.com/USDRCG/usdrcg.github.io/wiki/PAUP)
 
