@@ -1,6 +1,17 @@
 [Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
-## Gaussian
+## At-a-Glance
+
+| Item | Information |
+| --- | --- |
+| Description | Computational chemistry software with graphical user interface. | 
+| Command: GaussView | `gv file_name_optional` |
+| Command: Gaussian | `rungaussian file_name` |
+
+<hr>
+
+## User Guide
+
 
 Gaussian 09 is available on the HPC cluster. To run Gaussian, your account must be a member of the Gaussian group.
 
