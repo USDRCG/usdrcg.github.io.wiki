@@ -7,6 +7,7 @@
 | Description | Utility to load and manage apps and versions. | 
 | Dependencies |  |
 
+<hr>
 
 ## User Guide
 
