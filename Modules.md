@@ -1,6 +1,6 @@
 [Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
-## At-A-Glance
+## At-a-Glance
 
 | Item | Information |
 | --- | --- |
