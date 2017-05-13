@@ -5,7 +5,7 @@
 | Item | Information |
 | --- | --- |
 | Description | Computational chemistry software with graphical user interface (GaussView). | 
-| Command: GaussView | `gv file_name_optional` (Note: requires [X11 forwarding](https://github.com/USDRCG/usdrcg.github.io/wiki/X11-Forwarding) |
+| Command: GaussView | `gv file_name_optional` (requires [X11 forwarding](https://github.com/USDRCG/usdrcg.github.io/wiki/X11-Forwarding) |
 | Command: Gaussian | `rungaussian file_name` |
 
 <hr>
