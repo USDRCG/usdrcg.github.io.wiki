@@ -20,3 +20,4 @@
 
 ### Other Information
   * [Legacy Hardware Overview](https://github.com/USDRCG/usdrcg.github.io/wiki/Legacy-Hardware-Overview)
+  * [X11 Forwarding](https://github.com/USDRCG/usdrcg.github.io/wiki/X11-Forwarding)
