@@ -4,7 +4,7 @@
 
 | Item | Information |
 | --- | --- |
-| Description | Computational chemistry software with graphical user interface. | 
+| Description | Computational chemistry software with graphical user interface (GaussView). | 
 | Command: GaussView | `gv file_name_optional` |
 | Command: Gaussian | `rungaussian file_name` |
 
