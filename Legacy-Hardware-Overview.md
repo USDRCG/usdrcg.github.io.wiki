@@ -1,9 +1,7 @@
 [Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
 ### Overview
-680 Processing cores
-29 compute nodes, 1 login node,
-1 management node 
+680 Processing cores, 29 compute nodes, 1 login node, 1 management node 
 
 ### Processors
 Dual-, Quad-, 12-core, and 16-core AMD Opteron
