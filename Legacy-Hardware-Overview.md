@@ -1,8 +1,8 @@
 [Back to the USDRCG site](http://usdrcg.github.io/index.html)
 
 ### Overview
-744 Processing cores
-45 compute nodes, 1 login node,
+680 Processing cores
+29 compute nodes, 1 login node,
 1 management node 
 
 ### Processors
@@ -19,14 +19,6 @@ Dual-, Quad-, 12-core, and 16-core AMD Opteron
 Dedicated gigabit Ethernet compute and storage networks
 
 ### Details
-Compute nodes 0 through 15
-
-    Each node contains:
-
-    2x Dual Core AMD Opteron 285 processors (4 total cores)
-    8GB RAM
-    67GB local scratch disk
-
 Compute nodes 16 through 23
 
     Each node contains:
