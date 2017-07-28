@@ -17,7 +17,7 @@ Gaussian 09 is available on the HPC cluster. To run Gaussian, your account must 
 
 When you log in, type the following:
 
-    source /share/apps/g09/g09.sh
+    module load gaussian-09
 
 The above line may be included in (for example) your > .bashrc file if you do not wish to type it each time you log in.
 
