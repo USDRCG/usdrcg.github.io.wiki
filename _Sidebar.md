@@ -8,6 +8,9 @@
   4. [Interactive Session](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)
   5. [Batch Compute Jobs](https://github.com/USDRCG/usdrcg.github.io/wiki/Batch-Compute-Jobs)
 
+### Jobs, Queues, and Scheduling
+* [Logging in to an interactive session - qlogin](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Sessions)
+
 ### Software and Applications
   * rclone for:
     * [GoogleDrive](https://github.com/USDRCG/usdrcg.github.io/wiki/rclone:-Configuration-and-usage-for-Google-Drive)
