@@ -1,4 +1,7 @@
  [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki)
+### Lawrence User Docs
+* [SSH Log-In]
+* [Slurm Commands]
 
 ### New User Training
   0. [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
