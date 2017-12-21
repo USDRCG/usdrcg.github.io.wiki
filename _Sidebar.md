@@ -1,6 +1,6 @@
  [Wiki Home](https://github.com/USDRCG/usdrcg.github.io/wiki)
 ### Lawrence User Docs
-
+ * [SSH Login Lawrence Linux Mac]((https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Login-Lawrence)
 
 ### New User Training
   0. [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
