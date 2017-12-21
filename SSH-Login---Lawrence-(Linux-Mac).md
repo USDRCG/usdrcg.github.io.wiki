@@ -17,3 +17,7 @@ The password you type will not show up on the screen. Once logged in successfull
 
     Last login: (date and address here)
     [user.name@usd.local@login ~]$ 
+***
+
+[<<Previous Topic (Home)](https://github.com/USDRCG/usdrcg.github.io/wiki)     
+[Next Topic (Intro to Command Line)>>](https://github.com/USDRCG/usdrcg.github.io/wiki/Home-Directory-and-Intro-to-the-Command-Line)
