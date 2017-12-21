@@ -4,8 +4,7 @@
  * [Lawrence SSH Login for Windows](https://github.com/USDRCG/usdrcg.github.io/wiki/Lawrence-SSH-Login-for-Windows)
  * Slurm for:
    * [High-Memory Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-High-Memory-Node)
-   * [GPU Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-GPU-Node)
-   * [Visualization Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-Vis-Node)
+   * [GPU and Visualization Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-GPU-and-Visualization-Node)
 ### New User Training
   * [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
   * [SSH Log-In](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
