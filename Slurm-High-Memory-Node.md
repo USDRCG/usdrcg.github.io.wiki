@@ -1,0 +1,1 @@
+To access the high memory node, add “--partition=himem” to your command.
