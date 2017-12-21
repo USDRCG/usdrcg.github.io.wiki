@@ -1,3 +1,5 @@
+[Back to the USDRCG site](http://usdrcg.github.io/index.html)
+
 To start you will need to open a terminal or command line interface. 
 
 Next, you will need to login via an ssh session through the login node.
