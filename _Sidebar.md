@@ -3,12 +3,12 @@
  * [Lawrence SSH Login for Linux and Mac](https://github.com/USDRCG/usdrcg.github.io/wiki/Lawrence-SSH-Login-for-Linux-and-Mac)
 
 ### New User Training
-  0. [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
-  1. [SSH Log-In](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
-  2. [Home Directory and Intro to Command Line](https://github.com/USDRCG/usdrcg.github.io/wiki/Home-Directory-and-Intro-to-the-Command-Line)
-  3. [Data Transfer](https://github.com/USDRCG/usdrcg.github.io/wiki/Data-Transfer)
-  4. [Interactive Session](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)
-  5. [Batch Compute Jobs](https://github.com/USDRCG/usdrcg.github.io/wiki/Batch-Compute-Jobs)
+  * [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
+  * [SSH Log-In](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
+  * [Home Directory and Intro to Command Line](https://github.com/USDRCG/usdrcg.github.io/wiki/Home-Directory-and-Intro-to-the-Command-Line)
+  * [Data Transfer](https://github.com/USDRCG/usdrcg.github.io/wiki/Data-Transfer)
+  * [Interactive Session](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Session)
+  * [Batch Compute Jobs](https://github.com/USDRCG/usdrcg.github.io/wiki/Batch-Compute-Jobs)
 
 ### Jobs, Queues, and Scheduling
 * [Logging in to an interactive session - qlogin](https://github.com/USDRCG/usdrcg.github.io/wiki/Interactive-Sessions)
