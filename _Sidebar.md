@@ -5,7 +5,7 @@
  * Slurm for:
    * [High-Memory Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-High-Memory-Node)
    * [GPU Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-GPU-Node)
-   * [GPU Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-Vis-Node)
+   * [Visualization Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-Vis-Node)
 ### New User Training
   * [Start Here](https://github.com/USDRCG/usdrcg.github.io/wiki/New-User-Training)
   * [SSH Log-In](https://github.com/USDRCG/usdrcg.github.io/wiki/SSH-Log-In)
