@@ -2,6 +2,7 @@
 ### Lawrence User Docs
  * [Lawrence SSH Login for Linux and Mac](https://github.com/USDRCG/usdrcg.github.io/wiki/Lawrence-SSH-Login-for-Linux-and-Mac)
  * [Lawrence SSH Login for Windows](https://github.com/USDRCG/usdrcg.github.io/wiki/Lawrence-SSH-Login-for-Windows)
+ * [About Slurm](https://github.com/USDRCG/usdrcg.github.io/wiki/About-Slurm)
  * Slurm for:
    * [High-Memory Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-High-Memory-Node)
    * [GPU and Visualization Node](https://github.com/USDRCG/usdrcg.github.io/wiki/Slurm-GPU-and-Visualization-Node)
